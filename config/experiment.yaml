@@ -1,0 +1,25 @@
+# config/experiment.yaml
+
+data:
+  raw_path: "data/raw"
+  processed_path: "data/processed"
+
+features:
+  use_weather: True
+  lag_days: 3
+  rolling_window: 7
+
+model:
+  type: "RandomForest"
+  n_estimators: 100
+  max_depth: 5
+  random_state: 42
+
+training:
+  test_size: 0.2
+  shuffle: True
+
+backtest:
+  start_date: "2023-01-01"
+  end_date: "2023-12-31"
+  initial_cash: 100000
